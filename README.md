@@ -1,4 +1,4 @@
-﻿# NEXUS OPTIMIZER v3.0 🚀
+﻿# NEXUS OPTIMIZER v7.0 🚀
 
 [![GitHub License](https://img.shields.io/github/license/Mirandadevelopment/NEXUS-Optimizer?style=flat-square)](LICENSE)
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue?style=flat-square&logo=powershell)](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
