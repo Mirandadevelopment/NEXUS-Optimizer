@@ -1,0 +1,26 @@
+﻿# Windows
+Thumbs.db
+*.lnk
+$RECYCLE.BIN/
+
+# PowerShell
+*.ps1.log
+*.psc1
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.env
+
+# Logs
+*.log
+logs/
+
+# Backups
+*.bak
+*.backup
