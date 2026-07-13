@@ -299,7 +299,7 @@ function Remove-Bloatware {
 function Clean-Drivers {
     try {
         Write-Status $Strings.drivers "info"
-        Get-PnpDevice -ProblemCode CM_PROB_DISABLED | ForEach-Object {
+        Get-PnpDevice -Status "Error" -ErrorAction SilentlyContinue | ForEach-Object {
             Disable-PnpDevice -InputObject $_ -Confirm:$false -ErrorAction SilentlyContinue 2>$null
         }
         Write-Status "✅ Drivers cleaned" "success"
