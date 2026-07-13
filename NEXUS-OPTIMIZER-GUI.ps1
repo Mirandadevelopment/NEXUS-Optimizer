@@ -17,51 +17,51 @@ if (-not $admin) {
 #endregion
 
 #region Load Assemblies
-Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase, System.Windows.Forms
-[System.Windows.Forms.Application]::EnableVisualStyles()
+Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase
 #endregion
 
 #region Languages
 $Languages = @{
     'pt-br' = @{
         'title' = 'NEXUS OPTIMIZER v4.0'
-        'select_lang' = 'Selecione seu Idioma'
-        'temp_files' = '🗑️  Limpeza de Temp Files'
-        'cache' = '💾 Limpeza de Cache'
-        'services' = '⚙️  Otimizar Serviços'
-        'telemetry' = '📡 Desabilitar Telemetria'
-        'bloatware' = '📦 Remover Bloatware'
-        'drivers' = '🔧 Limpar Drivers'
-        'notifications' = '🔔 Desabilitar Notificações'
-        'startup' = '⚡ Otimizar Startup'
-        'eventlog' = '📋 Limpar Event Viewer'
-        'dns' = '🌐 Flush DNS'
-        'programs' = '📥 Desinstalar Programas'
-        'start' = '▶️  Iniciar Otimização'
+        'select_lang' = 'Selecione os Recursos'
+        'temp_files' = 'Limpeza de Temp Files'
+        'cache' = 'Limpeza de Cache'
+        'services' = 'Otimizar Servicos'
+        'telemetry' = 'Desabilitar Telemetria'
+        'bloatware' = 'Remover Bloatware'
+        'drivers' = 'Limpar Drivers'
+        'notifications' = 'Desabilitar Notificacoes'
+        'startup' = 'Otimizar Startup'
+        'eventlog' = 'Limpar Event Viewer'
+        'dns' = 'Flush DNS'
+        'programs' = 'Desinstalar Programas'
+        'start' = 'INICIAR OTIMIZACAO'
         'cancel' = 'Cancelar'
         'discord' = 'Discord: mirandadeveloper'
         'select_all' = 'Selecionar Tudo'
         'deselect_all' = 'Desselecionar Tudo'
         'optimize_all' = 'Otimizar Tudo'
         'status' = 'Status:'
-        'completed' = 'Concluído!'
+        'completed' = 'Concluido!'
         'running' = 'Executando...'
+        'duration' = 'Duracao:'
     }
     'en-us' = @{
         'title' = 'NEXUS OPTIMIZER v4.0'
-        'select_lang' = 'Select Your Language'
-        'temp_files' = '🗑️  Clean Temp Files'
-        'cache' = '💾 Clean Cache'
-        'services' = '⚙️  Optimize Services'
-        'telemetry' = '📡 Disable Telemetry'
-        'bloatware' = '📦 Remove Bloatware'
-        'drivers' = '🔧 Clean Drivers'
-        'notifications' = '🔔 Disable Notifications'
-        'startup' = '⚡ Optimize Startup'
-        'eventlog' = '📋 Clean Event Viewer'
-        'dns' = '🌐 Flush DNS'
-        'programs' = '📥 Uninstall Programs'
-        'start' = '▶️  Start Optimization'
+        'select_lang' = 'Select Resources'
+        'temp_files' = 'Clean Temp Files'
+        'cache' = 'Clean Cache'
+        'services' = 'Optimize Services'
+        'telemetry' = 'Disable Telemetry'
+        'bloatware' = 'Remove Bloatware'
+        'drivers' = 'Clean Drivers'
+        'notifications' = 'Disable Notifications'
+        'startup' = 'Optimize Startup'
+        'eventlog' = 'Clean Event Viewer'
+        'dns' = 'Flush DNS'
+        'programs' = 'Uninstall Programs'
+        'start' = 'START OPTIMIZATION'
         'cancel' = 'Cancel'
         'discord' = 'Discord: mirandadeveloper'
         'select_all' = 'Select All'
@@ -70,54 +70,32 @@ $Languages = @{
         'status' = 'Status:'
         'completed' = 'Completed!'
         'running' = 'Running...'
+        'duration' = 'Duration:'
     }
     'es-es' = @{
         'title' = 'NEXUS OPTIMIZER v4.0'
-        'select_lang' = 'Seleccione su Idioma'
-        'temp_files' = '🗑️  Limpiar Archivos Temp'
-        'cache' = '💾 Limpiar Caché'
-        'services' = '⚙️  Optimizar Servicios'
-        'telemetry' = '📡 Desactivar Telemetría'
-        'bloatware' = '📦 Eliminar Bloatware'
-        'drivers' = '🔧 Limpiar Drivers'
-        'notifications' = '🔔 Desactivar Notificaciones'
-        'startup' = '⚡ Optimizar Inicio'
-        'eventlog' = '📋 Limpiar Event Viewer'
-        'dns' = '🌐 Vaciar DNS'
-        'programs' = '📥 Desinstalar Programas'
-        'start' = '▶️  Iniciar Optimización'
+        'select_lang' = 'Seleccione Recursos'
+        'temp_files' = 'Limpiar Archivos Temp'
+        'cache' = 'Limpiar Cache'
+        'services' = 'Optimizar Servicios'
+        'telemetry' = 'Desactivar Telemetria'
+        'bloatware' = 'Eliminar Bloatware'
+        'drivers' = 'Limpiar Drivers'
+        'notifications' = 'Desactivar Notificaciones'
+        'startup' = 'Optimizar Inicio'
+        'eventlog' = 'Limpiar Event Viewer'
+        'dns' = 'Vaciar DNS'
+        'programs' = 'Desinstalar Programas'
+        'start' = 'INICIAR OPTIMIZACION'
         'cancel' = 'Cancelar'
         'discord' = 'Discord: mirandadeveloper'
         'select_all' = 'Seleccionar Todo'
         'deselect_all' = 'Deseleccionar Todo'
         'optimize_all' = 'Optimizar Todo'
         'status' = 'Estado:'
-        'completed' = '¡Completado!'
-        'running' = 'En ejecución...'
-    }
-    'fr-fr' = @{
-        'title' = 'NEXUS OPTIMIZER v4.0'
-        'select_lang' = 'Sélectionnez Votre Langue'
-        'temp_files' = '🗑️  Nettoyer les Fichiers Temp'
-        'cache' = '💾 Nettoyer le Cache'
-        'services' = '⚙️  Optimiser les Services'
-        'telemetry' = '📡 Désactiver la Télémétrie'
-        'bloatware' = '📦 Supprimer les Bloatwares'
-        'drivers' = '🔧 Nettoyer les Pilotes'
-        'notifications' = '🔔 Désactiver les Notifications'
-        'startup' = '⚡ Optimiser le Démarrage'
-        'eventlog' = '📋 Nettoyer Event Viewer'
-        'dns' = '🌐 Vider le DNS'
-        'programs' = '📥 Désinstaller des Programmes'
-        'start' = '▶️  Démarrer l''Optimisation'
-        'cancel' = 'Annuler'
-        'discord' = 'Discord: mirandadeveloper'
-        'select_all' = 'Tout Sélectionner'
-        'deselect_all' = 'Tout Désélectionner'
-        'optimize_all' = 'Tout Optimiser'
-        'status' = 'État:'
-        'completed' = 'Terminé!'
-        'running' = 'En cours...'
+        'completed' = 'Completado!'
+        'running' = 'En ejecucion...'
+        'duration' = 'Duracion:'
     }
 }
 
@@ -126,7 +104,7 @@ if (-not $Languages.ContainsKey($SystemLanguage)) { $SystemLanguage = 'en-us' }
 $Lang = $Languages[$SystemLanguage]
 #endregion
 
-#region XAML UI
+#region XAML UI (Fixed)
 $XAML = @"
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -134,129 +112,125 @@ $XAML = @"
         WindowStartupLocation="CenterScreen"
         Background="#1e1e1e"
         Foreground="#ffffff"
-        Width="1000"
-        Height="800"
-        ResizeMode="CanResize"
-        WindowStyle="SingleBorderWindow">
+        Width="950"
+        Height="750">
     <Grid Background="#1e1e1e">
-        <StackPanel Margin="20" VerticalAlignment="Stretch">
+        <DockPanel LastChildFill="True" Margin="15">
             
             <!-- Header -->
-            <Grid Margin="0,0,0,20" Background="#2d2d2d" Padding="15" CornerRadius="8">
+            <Border DockPanel.Dock="Top" Background="#0d0d0d" CornerRadius="5" Padding="15" Margin="0,0,0,15">
                 <StackPanel>
-                    <TextBlock Text="$($Lang.title)" FontSize="28" FontWeight="Bold" Foreground="#00d4ff" Margin="0,0,0,5"/>
-                    <TextBlock Text="$($Lang.discord)" FontSize="12" Foreground="#ff6b00" FontWeight="Bold"/>
+                    <TextBlock Text="$($Lang.title)" FontSize="28" FontWeight="Bold" Foreground="#00d4ff"/>
+                    <TextBlock Text="$($Lang.discord)" FontSize="11" Foreground="#ff6b00" Margin="0,5,0,0"/>
                 </StackPanel>
-            </Grid>
+            </Border>
 
-            <!-- Features Selection -->
-            <GroupBox Header="$($Lang.select_lang)" Foreground="#ffffff" Margin="0,0,0,15" Background="#2d2d2d" Padding="15">
-                <StackPanel>
-                    <Grid Margin="0,0,0,10">
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*"/>
-                            <ColumnDefinition Width="*"/>
-                            <ColumnDefinition Width="*"/>
-                        </Grid.ColumnDefinitions>
-                        <Button x:Name="BTN_SelectAll" Content="$($Lang.select_all)" Grid.Column="0" Margin="0,0,5,0" Background="#00a8cc" Foreground="white" Padding="10"/>
-                        <Button x:Name="BTN_DeselectAll" Content="$($Lang.deselect_all)" Grid.Column="1" Margin="5,0,5,0" Background="#333333" Foreground="white" Padding="10"/>
-                        <Button x:Name="BTN_OptimizeAll" Content="$($Lang.optimize_all)" Grid.Column="2" Margin="5,0,0,0" Background="#00cc88" Foreground="black" Padding="10" FontWeight="Bold"/>
-                    </Grid>
+            <!-- Buttons Bar -->
+            <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10" Height="40">
+                <Button x:Name="BTN_SelectAll" Content="$($Lang.select_all)" Background="#00a8cc" Foreground="white" Padding="15,10" Margin="0,0,5,0" FontWeight="Bold"/>
+                <Button x:Name="BTN_DeselectAll" Content="$($Lang.deselect_all)" Background="#555555" Foreground="white" Padding="15,10" Margin="5,0,5,0" FontWeight="Bold"/>
+                <Button x:Name="BTN_OptimizeAll" Content="$($Lang.optimize_all)" Background="#00cc88" Foreground="black" Padding="15,10" Margin="5,0,0,0" FontWeight="Bold"/>
+            </StackPanel>
 
-                    <ScrollViewer Height="250" VerticalScrollBarVisibility="Auto" Margin="0,0,0,10">
-                        <StackPanel x:Name="PANEL_Checkboxes">
-                            <CheckBox x:Name="CB_TempFiles" Content="$($Lang.temp_files)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True"/>
-                            <CheckBox x:Name="CB_Cache" Content="$($Lang.cache)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True"/>
-                            <CheckBox x:Name="CB_Services" Content="$($Lang.services)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True"/>
-                            <CheckBox x:Name="CB_Telemetry" Content="$($Lang.telemetry)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True"/>
-                            <CheckBox x:Name="CB_Bloatware" Content="$($Lang.bloatware)" Foreground="#ffffff" Margin="0,5" FontSize="11"/>
-                            <CheckBox x:Name="CB_Drivers" Content="$($Lang.drivers)" Foreground="#ffffff" Margin="0,5" FontSize="11"/>
-                            <CheckBox x:Name="CB_Notifications" Content="$($Lang.notifications)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True"/>
-                            <CheckBox x:Name="CB_Startup" Content="$($Lang.startup)" Foreground="#ffffff" Margin="0,5" FontSize="11"/>
-                            <CheckBox x:Name="CB_EventLog" Content="$($Lang.eventlog)" Foreground="#ffffff" Margin="0,5" FontSize="11"/>
-                            <CheckBox x:Name="CB_DNS" Content="$($Lang.dns)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True"/>
-                            <CheckBox x:Name="CB_Programs" Content="$($Lang.programs)" Foreground="#ffffff" Margin="0,5" FontSize="11"/>
-                        </StackPanel>
-                    </ScrollViewer>
-                </StackPanel>
-            </GroupBox>
+            <!-- Checkboxes -->
+            <Border DockPanel.Dock="Top" Background="#2d2d2d" CornerRadius="5" Padding="15" Margin="0,0,0,15">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" Height="250">
+                    <StackPanel x:Name="PANEL_Checkboxes">
+                        <CheckBox x:Name="CB_TempFiles" Content="$($Lang.temp_files)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True" Padding="10,0"/>
+                        <CheckBox x:Name="CB_Cache" Content="$($Lang.cache)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True" Padding="10,0"/>
+                        <CheckBox x:Name="CB_Services" Content="$($Lang.services)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True" Padding="10,0"/>
+                        <CheckBox x:Name="CB_Telemetry" Content="$($Lang.telemetry)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True" Padding="10,0"/>
+                        <CheckBox x:Name="CB_Bloatware" Content="$($Lang.bloatware)" Foreground="#ffffff" Margin="0,5" FontSize="11" Padding="10,0"/>
+                        <CheckBox x:Name="CB_Drivers" Content="$($Lang.drivers)" Foreground="#ffffff" Margin="0,5" FontSize="11" Padding="10,0"/>
+                        <CheckBox x:Name="CB_Notifications" Content="$($Lang.notifications)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True" Padding="10,0"/>
+                        <CheckBox x:Name="CB_Startup" Content="$($Lang.startup)" Foreground="#ffffff" Margin="0,5" FontSize="11" Padding="10,0"/>
+                        <CheckBox x:Name="CB_EventLog" Content="$($Lang.eventlog)" Foreground="#ffffff" Margin="0,5" FontSize="11" Padding="10,0"/>
+                        <CheckBox x:Name="CB_DNS" Content="$($Lang.dns)" Foreground="#ffffff" Margin="0,5" FontSize="11" IsChecked="True" Padding="10,0"/>
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
 
             <!-- Output Log -->
-            <TextBlock Text="$($Lang.status)" FontSize="12" Foreground="#888888" Margin="0,0,0,5"/>
-            <TextBox x:Name="TB_Output" 
-                     Background="#0d0d0d" 
-                     Foreground="#00ff00"
-                     Height="200"
-                     TextWrapping="Wrap"
-                     VerticalScrollBarVisibility="Auto"
-                     FontFamily="Courier New"
-                     FontSize="10"
-                     IsReadOnly="True"
-                     Padding="10"
-                     Margin="0,0,0,15"
-                     Opacity="0.9"/>
+            <StackPanel DockPanel.Dock="Bottom" Margin="0,15,0,0">
+                <Grid Margin="0,0,0,10" Height="30">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="200"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock x:Name="TB_Status" Text="" Foreground="#00ff00" FontSize="11" Grid.Column="0" VerticalAlignment="Center"/>
+                    <ProgressBar x:Name="PB_Progress" Grid.Column="1" Background="#333333" Foreground="#00d4ff" Margin="10,0,0,0"/>
+                </Grid>
 
-            <!-- Status Bar -->
-            <Grid Margin="0,0,0,15">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="*"/>
-                    <ColumnDefinition Width="Auto"/>
-                </Grid.ColumnDefinitions>
-                <TextBlock x:Name="TB_Status" Text="" Foreground="#00ff00" FontSize="11" Grid.Column="0"/>
-                <ProgressBar x:Name="PB_Progress" Width="150" Height="15" Grid.Column="1" Background="#2d2d2d" Foreground="#00d4ff"/>
-            </Grid>
+                <TextBox x:Name="TB_Output" 
+                         Background="#0d0d0d" 
+                         Foreground="#00ff00"
+                         Height="150"
+                         TextWrapping="Wrap"
+                         VerticalScrollBarVisibility="Auto"
+                         FontFamily="Courier New"
+                         FontSize="9"
+                         IsReadOnly="True"
+                         Padding="10"
+                         Margin="0,0,0,10"
+                         Opacity="0.95"/>
 
-            <!-- Buttons -->
-            <Grid Margin="0,0,0,0">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="*"/>
-                    <ColumnDefinition Width="*"/>
-                </Grid.ColumnDefinitions>
-                <Button x:Name="BTN_Start" Content="$($Lang.start)" Background="#00d4ff" Foreground="#000000" FontSize="14" FontWeight="Bold" Padding="15,20" Grid.Column="0" Margin="0,0,5,0" Height="50" Cursor="Hand"/>
-                <Button x:Name="BTN_Cancel" Content="$($Lang.cancel)" Background="#cc0000" Foreground="white" FontSize="14" FontWeight="Bold" Padding="15,20" Grid.Column="1" Margin="5,0,0,0" Height="50" Cursor="Hand"/>
-            </Grid>
-        </StackPanel>
+                <Grid Height="50">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="200"/>
+                    </Grid.ColumnDefinitions>
+                    <Button x:Name="BTN_Start" Content="$($Lang.start)" Background="#00d4ff" Foreground="black" FontSize="12" FontWeight="Bold" Grid.Column="0" Margin="0,0,5,0" Cursor="Hand"/>
+                    <Button x:Name="BTN_Cancel" Content="$($Lang.cancel)" Background="#cc0000" Foreground="white" FontSize="12" FontWeight="Bold" Grid.Column="1" Margin="5,0,0,0" Cursor="Hand"/>
+                </Grid>
+            </StackPanel>
+        </DockPanel>
     </Grid>
 </Window>
 "@
 
-$Window = [Windows.Markup.XamlReader]::Parse($XAML)
-$Grid = $Window.Content
+try {
+    $Window = [Windows.Markup.XamlReader]::Parse($XAML)
+} catch {
+    Write-Host "XAML Parse Error: $_" -ForegroundColor Red
+    exit 1
+}
 
 # Get Controls
-$CB_TempFiles = $Grid.FindName("CB_TempFiles")
-$CB_Cache = $Grid.FindName("CB_Cache")
-$CB_Services = $Grid.FindName("CB_Services")
-$CB_Telemetry = $Grid.FindName("CB_Telemetry")
-$CB_Bloatware = $Grid.FindName("CB_Bloatware")
-$CB_Drivers = $Grid.FindName("CB_Drivers")
-$CB_Notifications = $Grid.FindName("CB_Notifications")
-$CB_Startup = $Grid.FindName("CB_Startup")
-$CB_EventLog = $Grid.FindName("CB_EventLog")
-$CB_DNS = $Grid.FindName("CB_DNS")
-$CB_Programs = $Grid.FindName("CB_Programs")
-$TB_Output = $Grid.FindName("TB_Output")
-$TB_Status = $Grid.FindName("TB_Status")
-$PB_Progress = $Grid.FindName("PB_Progress")
-$BTN_Start = $Grid.FindName("BTN_Start")
-$BTN_Cancel = $Grid.FindName("BTN_Cancel")
-$BTN_SelectAll = $Grid.FindName("BTN_SelectAll")
-$BTN_DeselectAll = $Grid.FindName("BTN_DeselectAll")
-$BTN_OptimizeAll = $Grid.FindName("BTN_OptimizeAll")
+$CB_TempFiles = $Window.FindName("CB_TempFiles")
+$CB_Cache = $Window.FindName("CB_Cache")
+$CB_Services = $Window.FindName("CB_Services")
+$CB_Telemetry = $Window.FindName("CB_Telemetry")
+$CB_Bloatware = $Window.FindName("CB_Bloatware")
+$CB_Drivers = $Window.FindName("CB_Drivers")
+$CB_Notifications = $Window.FindName("CB_Notifications")
+$CB_Startup = $Window.FindName("CB_Startup")
+$CB_EventLog = $Window.FindName("CB_EventLog")
+$CB_DNS = $Window.FindName("CB_DNS")
+$TB_Output = $Window.FindName("TB_Output")
+$TB_Status = $Window.FindName("TB_Status")
+$PB_Progress = $Window.FindName("PB_Progress")
+$BTN_Start = $Window.FindName("BTN_Start")
+$BTN_Cancel = $Window.FindName("BTN_Cancel")
+$BTN_SelectAll = $Window.FindName("BTN_SelectAll")
+$BTN_DeselectAll = $Window.FindName("BTN_DeselectAll")
+$BTN_OptimizeAll = $Window.FindName("BTN_OptimizeAll")
 #endregion
 
 #region Functions
 function Add-Log {
     param([string]$Message)
-    $TB_Output.AppendText("[$(Get-Date -Format 'HH:mm:ss')] $Message`n")
-    $TB_Output.ScrollToEnd()
-    [System.Windows.Forms.Application]::Current.Dispatcher.Invoke([action]{})
+    $TB_Output.Dispatcher.Invoke([action]{
+        $TB_Output.AppendText("[$(Get-Date -Format 'HH:mm:ss')] $Message`n")
+        $TB_Output.ScrollToEnd()
+    })
 }
 
 function Set-Status {
     param([string]$Text, [int]$Progress = 0)
-    $TB_Status.Text = $Text
-    $PB_Progress.Value = $Progress
+    $TB_Status.Dispatcher.Invoke([action]{
+        $TB_Status.Text = $Text
+        $PB_Progress.Value = [Math]::Min($Progress, 100)
+    })
 }
 
 function Clean-TempFiles {
@@ -309,7 +283,7 @@ function Disable-Telemetry {
 function Remove-Bloatware {
     try {
         Add-Log "$($Lang.bloatware)..."
-        $Bloatware = @('Microsoft.BingWeather', 'Microsoft.GetHelp', 'Microsoft.MicrosoftStickyNotes')
+        $Bloatware = @('Microsoft.BingWeather', 'Microsoft.GetHelp', 'Microsoft.MicrosoftStickyNotes', 'Microsoft.MicrosoftSolitaireCollection')
         foreach ($App in $Bloatware) {
             Get-AppxPackage -Name $App -ErrorAction SilentlyContinue | Remove-AppxPackage -ErrorAction SilentlyContinue 2>$null
         }
@@ -374,21 +348,6 @@ function Flush-DNS {
         Add-Log "❌ Error: $_"
     }
 }
-
-function Show-Programs {
-    $programs = Get-WmiObject Win32_Product | Select-Object Name, Version, Vendor
-    $programList = $programs | Out-GridView -Title "$($Lang.programs)" -OutputMode Multiple
-    
-    foreach ($program in $programList) {
-        try {
-            Add-Log "Uninstalling: $($program.Name)..."
-            Get-WmiObject Win32_Product | Where-Object Name -eq $program.Name | ForEach-Object { $_.Uninstall() | Out-Null }
-            Add-Log "✅ $($program.Name) uninstalled"
-        } catch {
-            Add-Log "❌ Error uninstalling $($program.Name): $_"
-        }
-    }
-}
 #endregion
 
 #region Event Handlers
@@ -396,77 +355,85 @@ $BTN_Start.Add_Click({
     $BTN_Start.IsEnabled = $false
     $BTN_Cancel.IsEnabled = $false
     
-    $total = 11
+    $startTime = Get-Date
+    $total = 10
     $current = 0
     
     if ($CB_TempFiles.IsChecked) { 
         Clean-TempFiles
         $current++
         Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
+        Start-Sleep -Milliseconds 500
     }
     
     if ($CB_Cache.IsChecked) { 
         Clean-Cache
         $current++
         Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
+        Start-Sleep -Milliseconds 500
     }
     
     if ($CB_Services.IsChecked) { 
         Disable-Services
         $current++
         Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
+        Start-Sleep -Milliseconds 500
     }
     
     if ($CB_Telemetry.IsChecked) { 
         Disable-Telemetry
         $current++
         Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
+        Start-Sleep -Milliseconds 500
     }
     
     if ($CB_Bloatware.IsChecked) { 
         Remove-Bloatware
         $current++
         Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
+        Start-Sleep -Milliseconds 500
     }
     
     if ($CB_Drivers.IsChecked) { 
         Clean-Drivers
         $current++
         Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
+        Start-Sleep -Milliseconds 500
     }
     
     if ($CB_Notifications.IsChecked) { 
         Disable-Notifications
         $current++
         Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
+        Start-Sleep -Milliseconds 500
     }
     
     if ($CB_Startup.IsChecked) { 
         Optimize-Startup
         $current++
         Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
+        Start-Sleep -Milliseconds 500
     }
     
     if ($CB_EventLog.IsChecked) { 
         Clean-EventLog
         $current++
         Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
+        Start-Sleep -Milliseconds 500
     }
     
     if ($CB_DNS.IsChecked) { 
         Flush-DNS
         $current++
         Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
+        Start-Sleep -Milliseconds 500
     }
     
-    if ($CB_Programs.IsChecked) {
-        Show-Programs
-        $current++
-        Set-Status "$($Lang.running) ($current/$total)" ([int]($current/$total*100))
-    }
+    $endTime = Get-Date
+    $duration = ($endTime - $startTime).TotalSeconds
     
     Add-Log ""
-    Add-Log "✅✅ $($Lang.completed)"
+    Add-Log "✅ $($Lang.completed) - $($Lang.duration) $([Math]::Round($duration, 2))s"
     Set-Status "$($Lang.completed)" 100
     
     $BTN_Start.IsEnabled = $true
@@ -488,7 +455,6 @@ $BTN_SelectAll.Add_Click({
     $CB_Startup.IsChecked = $true
     $CB_EventLog.IsChecked = $true
     $CB_DNS.IsChecked = $true
-    $CB_Programs.IsChecked = $true
 })
 
 $BTN_DeselectAll.Add_Click({
@@ -502,7 +468,6 @@ $BTN_DeselectAll.Add_Click({
     $CB_Startup.IsChecked = $false
     $CB_EventLog.IsChecked = $false
     $CB_DNS.IsChecked = $false
-    $CB_Programs.IsChecked = $false
 })
 
 $BTN_OptimizeAll.Add_Click({
@@ -516,9 +481,8 @@ $BTN_OptimizeAll.Add_Click({
     $CB_Startup.IsChecked = $true
     $CB_EventLog.IsChecked = $true
     $CB_DNS.IsChecked = $true
-    $CB_Programs.IsChecked = $true
     
-    # Simular click no botão Start
+    Start-Sleep -Milliseconds 200
     $BTN_Start.RaiseEvent([System.Windows.RoutedEventArgs]::new([System.Windows.Controls.Button]::ClickEvent))
 })
 #endregion
