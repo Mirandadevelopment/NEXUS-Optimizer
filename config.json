@@ -1,0 +1,115 @@
+﻿{
+    "modules":  {
+                    "tools":  {
+                                  "event_viewer":  "Event Viewer",
+                                  "process_monitor":  "Process Monitor",
+                                  "task_scheduler":  "Task Scheduler",
+                                  "system_info":  "System Information",
+                                  "disk_analyzer":  "Disk Analyzer"
+                              },
+                    "cleanup":  {
+                                    "temp_clean":  "Temporary Files",
+                                    "downloads_clean":  "Downloads Folder",
+                                    "browser_clean":  "Clean Browser Data",
+                                    "cache_clean":  "System Cache",
+                                    "registry_clean":  "Deep Registry Cleanup",
+                                    "recycle_bin":  "Recycle Bin"
+                                },
+                    "performance":  {
+                                        "game_mode":  "Game Mode",
+                                        "ram_optimize":  "RAM Optimization",
+                                        "startup_clean":  "Startup Programs",
+                                        "ssd_optimize":  "SSD Optimization",
+                                        "gpu_optimize":  "GPU Optimization",
+                                        "network_optimize":  "Network Optimization"
+                                    },
+                    "security":  {
+                                     "firewall_check":  "Firewall Status",
+                                     "defender_update":  "Update Windows Defender",
+                                     "malware_scan":  "Malware Scanner",
+                                     "antivirus_scan":  "Full Antivirus Scan"
+                                 },
+                    "system":  {
+                                   "drivers_clean":  "Clean Drivers",
+                                   "restore_points":  "Manage Restore Points",
+                                   "backup_system":  "System Backup",
+                                   "windows_update_optimize":  "Optimize Windows Update",
+                                   "telemetry_disable":  "Disable Telemetry",
+                                   "bloatware_remove":  "Remove Bloatware"
+                               }
+                },
+    "presets":  {
+                    "minimal":  {
+                                    "description":  "Safe minimal changes",
+                                    "name":  "Minimal",
+                                    "enabled":  [
+                                                    "cache_clean",
+                                                    "temp_clean",
+                                                    "dns_flush"
+                                                ]
+                                },
+                    "gaming":  {
+                                   "description":  "Maximum performance for gaming",
+                                   "name":  "Gaming",
+                                   "enabled":  [
+                                                   "game_mode",
+                                                   "ram_optimize",
+                                                   "ssd_optimize",
+                                                   "gpu_optimize",
+                                                   "startup_clean",
+                                                   "network_optimize",
+                                                   "telemetry_disable",
+                                                   "bloatware_remove"
+                                               ]
+                               },
+                    "standard":  {
+                                     "description":  "Balanced optimization for all users",
+                                     "name":  "Standard",
+                                     "enabled":  [
+                                                     "browser_clean",
+                                                     "cache_clean",
+                                                     "temp_clean",
+                                                     "telemetry_disable",
+                                                     "bloatware_remove",
+                                                     "ram_optimize",
+                                                     "startup_optimize",
+                                                     "network_optimize",
+                                                     "dns_flush"
+                                                 ]
+                                 },
+                    "advanced":  {
+                                     "description":  "Deep tweaks for power users",
+                                     "name":  "Advanced",
+                                     "enabled":  [
+                                                     "browser_clean",
+                                                     "registry_clean",
+                                                     "cache_clean",
+                                                     "temp_clean",
+                                                     "telemetry_disable",
+                                                     "bloatware_remove",
+                                                     "drivers_clean",
+                                                     "ram_optimize",
+                                                     "game_mode",
+                                                     "ssd_optimize",
+                                                     "startup_optimize",
+                                                     "network_optimize",
+                                                     "windows_update_optimize",
+                                                     "dns_flush",
+                                                     "malware_scan"
+                                                 ]
+                                 },
+                    "developer":  {
+                                      "description":  "Optimized for developers",
+                                      "name":  "Developer",
+                                      "enabled":  [
+                                                      "browser_clean",
+                                                      "cache_clean",
+                                                      "ram_optimize",
+                                                      "network_optimize",
+                                                      "gpu_optimize",
+                                                      "startup_optimize",
+                                                      "windows_update_optimize"
+                                                  ]
+                                  }
+                }
+}
