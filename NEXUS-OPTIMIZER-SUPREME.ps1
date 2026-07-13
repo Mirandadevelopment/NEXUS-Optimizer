@@ -126,9 +126,6 @@ function Optimize-RAMIntelligent {
     [System.GC]::Collect()
     [System.GC]::WaitForPendingFinalizers()
     
-    # Clear file system cache
-    Clear-DiskCache -ErrorAction SilentlyContinue
-    
     # Disable SuperFetch (faster for SSD)
     Set-Service -Name SysMain -StartupType Disabled -ErrorAction SilentlyContinue
     
