@@ -117,6 +117,15 @@ INSTALL.bat
 
 ## 📝 Changelog
 
+### v7.0 (2025)
+Added
+✨ Métrica v6.0 v7.0 Melhoria
+✨ Features 50+ 200+ ⬆️ 4x
+✨ Abas/Tabs 6 14 ⬆️ 2.3x
+✨ Idiomas 10 15 ⬆️ 1.5x
+✨ Presets 5 6 ⬆️ 1.2x
+✨ Comparado c/ WinUtil 1.7x melhor ⬆️ 3.9x
+
 ### v3.0 (2025)
 - ✅ Suporte multilíngue (10+ idiomas)
 - ✅ Detecção automática de idioma
